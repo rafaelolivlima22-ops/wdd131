@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Press Start | Video Games for Teens</title>
+    <meta name="description" content="Explore the world of video games with Press Start. Discover game lists, suggestions, and more.">
+    <link rel="stylesheet" href="styles/w6project.css">
+    <script src="scripts/Data.js" defer></script>
+    <script src="scripts/Main.js" defer></script>
+    <script src="scripts/Home.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <h1>Press Start</h1>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="projectindex.html" aria-current="page">Home</a></li>
+                <li><a href="gamelist.html">Games</a></li>
+                <li><a href="suggest.html">Suggestions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div>
+                <h2>Welcome to Press Start!</h2>
+                <p>Discovering video games and having fun playing! Press Start is a friendly guide for teens who want to find their next favorite game, whether it is a quick match with friends or a long adventure.</p>
+                <p><a class="button" href="gamelist.html">Browse the games</a></p>
+            </div>
+            <img src="images/gameforteens.jpg" alt="Teenagers playing video games" width="600" height="400" loading="lazy">
+        </section>
+
+        <section aria-labelledby="why-title">
+            <h2 id="why-title">Why Press Start?</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Easy to browse</h3>
+                    <p>Filter the list by genre, search by name, and sort by title or release year to find what fits your mood.</p>
+                </article>
+                <article class="card">
+                    <h3>Rated for teens</h3>
+                    <p>Every game shows its ESRB rating, so you and your family can pick something that is a good match.</p>
+                </article>
+                <article class="card">
+                    <h3>Your voice counts</h3>
+                    <p>Know a great game we missed? Send a suggestion and it will be saved right in your browser.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="panel" aria-labelledby="featured-title">
+            <h2 id="featured-title">Game of the moment</h2>
+            <div id="featured-game" aria-live="polite"></div>
+            <p><button type="button" class="button" id="pick-game">Pick another game</button></p>
+        </section>
+
+        <section class="panel" aria-labelledby="favorites-title">
+            <h2 id="favorites-title">Your favorites</h2>
+            <p id="favorites-summary"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year">2026</span> Rafael Oliveira de Lima | Press Start</p>
+        <p id="last-modified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

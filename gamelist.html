@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games | Press Start</title>
+    <meta name="description" content="Browse, search, filter and save teen-friendly video games on Press Start.">
+    <link rel="stylesheet" href="styles/w6project.css">
+    <script src="scripts/Data.js" defer></script>
+    <script src="scripts/Main.js" defer></script>
+    <script src="scripts/games.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <h1>Press Start</h1>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="projectindex.html">Home</a></li>
+                <li><a href="gamelist.html" aria-current="page">Games</a></li>
+                <li><a href="suggest.html">Suggestions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <h2>Find your next game</h2>
+        <p>Search the list, filter by genre, and save your favorites in this browser.</p>
+
+        <form class="controls" id="controls">
+            <div class="field">
+                <label for="search">Search by game title</label>
+                <input type="search" id="search" name="search">
+            </div>
+            <div class="field">
+                <label for="genre">Genre</label>
+                <select id="genre" name="genre">
+                    <option value="all">All genres</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="sort">Sort by</label>
+                <select id="sort" name="sort">
+                    <option value="title">Title</option>
+                    <option value="newest">Newest first</option>
+                    <option value="oldest">Oldest first</option>
+                </select>
+            </div>
+        </form>
+
+        <p id="results-count" aria-live="polite"></p>
+        <p id="favorite-count" aria-live="polite"></p>
+        <section class="card-grid" id="game-grid" aria-label="Games"></section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year">2026</span> Rafael Oliveira de Lima | Press Start</p>
+        <p id="last-modified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+</html>

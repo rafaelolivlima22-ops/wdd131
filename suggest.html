@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suggestions | Press Start</title>
+    <meta name="description" content="Suggest a video game for Press Start.">
+    <link rel="stylesheet" href="styles/w6project.css">
+    <script src="scripts/Main.js" defer></script>
+    <script src="scripts/suggest.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <h1>Press Start</h1>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="projectindex.html">Home</a></li>
+                <li><a href="gamelist.html">Games</a></li>
+                <li><a href="suggest.html" aria-current="page">Suggestions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <h2>Suggest a game</h2>
+        <p>Tell us about a game you think teens would enjoy. Your suggestion is saved in this browser.</p>
+
+        <form id="suggest-form">
+            <div class="field">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+                <label for="title">Game title</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            <div class="field">
+                <label for="genre">Genre</label>
+                <select id="genre" name="genre" required>
+                    <option value="">Choose a genre</option>
+                    <option value="Action">Action</option>
+                    <option value="Adventure">Adventure</option>
+                    <option value="Puzzle">Puzzle</option>
+                    <option value="Racing">Racing</option>
+                    <option value="Role-playing">Role-playing</option>
+                    <option value="Simulation">Simulation</option>
+                    <option value="Sports">Sports</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <fieldset>
+                <legend>Platforms (choose at least one)</legend>
+                <div class="option-row">
+                    <label class="option"><input type="checkbox" name="platform" value="PC"> PC</label>
+                    <label class="option"><input type="checkbox" name="platform" value="PlayStation"> PlayStation</label>
+                    <label class="option"><input type="checkbox" name="platform" value="Xbox"> Xbox</label>
+                    <label class="option"><input type="checkbox" name="platform" value="Nintendo Switch"> Nintendo Switch</label>
+                    <label class="option"><input type="checkbox" name="platform" value="Mobile"> Mobile</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>How do you prefer to play?</legend>
+                <div class="option-row">
+                    <label class="option"><input type="radio" name="mode" value="Single-player" required> Single-player</label>
+                    <label class="option"><input type="radio" name="mode" value="Multiplayer"> Multiplayer</label>
+                    <label class="option"><input type="radio" name="mode" value="Both"> Both</label>
+                </div>
+            </fieldset>
+
+            <div class="field">
+                <label for="reason">Why do you recommend it?</label>
+                <textarea id="reason" name="reason" maxlength="300" required></textarea>
+                <span id="reason-counter">300 characters left</span>
+            </div>
+
+            <button type="submit" class="button">Send suggestion</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+        </form>
+
+        <section class="panel" aria-labelledby="saved-suggestions-title">
+            <h2 id="saved-suggestions-title">Saved suggestions</h2>
+            <ul id="suggestion-list" class="suggestion-list"></ul>
+            <button type="button" class="button button-secondary" id="clear-suggestions" hidden>Clear suggestions</button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year">2026</span> Rafael Oliveira de Lima | Press Start</p>
+        <p id="last-modified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+</html>
