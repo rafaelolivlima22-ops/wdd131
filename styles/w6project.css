@@ -197,7 +197,6 @@ main {
 .button:hover {
     background-color: #ffffff;
     border-color: #ffffff;
-    color: var(--dark-text);
 }
 
 .button-secondary {
@@ -209,7 +208,6 @@ main {
 .button-secondary:hover {
     background-color: var(--surface-2);
     border-color: var(--muted);
-    color: var(--text);
 }
 
 .fav-btn {

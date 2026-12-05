@@ -2,7 +2,6 @@
 const searchInput = document.querySelector("#search");
 const genreSelect = document.querySelector("#genre");
 const sortSelect = document.querySelector("#sort");
-const controls = document.querySelector("#controls");
 const gameGrid = document.querySelector("#game-grid");
 const resultsCount = document.querySelector("#results-count");
 const favoriteCount = document.querySelector("#favorite-count");
@@ -103,7 +102,6 @@ searchInput.addEventListener("input", showGames);
 genreSelect.addEventListener("change", showGames);
 sortSelect.addEventListener("change", showGames);
 gameGrid.addEventListener("click", toggleFavorite);
-controls.addEventListener("submit", (event) => event.preventDefault());
 
 fillGenreOptions();
 showGames();
